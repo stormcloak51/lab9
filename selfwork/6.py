@@ -1,6 +1,3 @@
-from itertools import islice
-
-
 def prime_generator():
     """Бесконечный генератор простых чисел"""
     num = 2
